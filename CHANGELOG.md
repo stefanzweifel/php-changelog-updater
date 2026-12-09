@@ -5,9 +5,25 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased](https://github.com/stefanzweifel/php-changelog-updater/compare/v1.13.0...HEAD)
+## [Unreleased](https://github.com/stefanzweifel/php-changelog-updater/compare/v1.13.1...HEAD)
 
 <!-- New Release notes will be placed here automatically -->
+## [v1.13.1](https://github.com/stefanzweifel/php-changelog-updater/compare/v1.13.0...v1.13.1) - 2026-12-09
+
+### Fixed
+
+- Update Dependencies and create new build ([#192](https://github.com/stefanzweifel/php-changelog-updater/pull/192))
+
+### Dependency Updates
+
+- Bump larastan/larastan from 3.15.0 to 3.16.0 ([#190](https://github.com/stefanzweifel/php-changelog-updater/pull/190))
+- Bump league/commonmark from 2.10.10 to 2.10.11 ([#191](https://github.com/stefanzweifel/php-changelog-updater/pull/191))
+- Bump league/commonmark from 2.10.7 to 2.10.10 ([#187](https://github.com/stefanzweifel/php-changelog-updater/pull/187))
+- Bump laravel-zero/framework from 13.0.0 to 13.1.0 ([#188](https://github.com/stefanzweifel/php-changelog-updater/pull/188))
+- Bump rector/rector from 2.8.5 to 2.9.2 ([#189](https://github.com/stefanzweifel/php-changelog-updater/pull/189))
+- Bump pestphp/pest from 5.3.5 to 5.3.7 ([#186](https://github.com/stefanzweifel/php-changelog-updater/pull/186))
+- Bump rector/rector from 2.8.4 to 2.8.5 ([#185](https://github.com/stefanzweifel/php-changelog-updater/pull/185))
+
 ## [v1.13.0](https://github.com/stefanzweifel/php-changelog-updater/compare/v1.12.0...v1.13.0) - 2026-11-17
 
 ### Added
